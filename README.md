@@ -43,3 +43,7 @@ getm -json https://example.com
 ## API
 
 Uses the [markdown.new](https://markdown.new/) API by Cloudflare. No API key required. Rate limited to 500 requests/day per IP.
+
+## License
+
+[MIT](LICENSE)
